@@ -1,0 +1,12 @@
+[project]
+name = "mcp-image"
+version = "0.1.0"
+dependencies = [
+    "replicate",
+    "mcp",
+    "requests",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
